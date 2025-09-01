@@ -1,13 +1,12 @@
 from flask import Flask
 import logging
 import time
-import random
 
 app = Flask(__name__)
 
-# Logging setup
+# Logging setup (writes to mounted logs directory)
 logging.basicConfig(
-    filename='/logs/app.log',
+    filename='/app/logs/app.log',
     level=logging.INFO,
     format='%(asctime)s %(levelname)s: %(message)s'
 )
@@ -25,5 +24,5 @@ def error():
     return "Error logged!", 500
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
-
+    # Run on port 5005 instead of 5000
+    app.run(host="0.0.0.0", port=5005)
