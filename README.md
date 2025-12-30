@@ -1,1 +1,1 @@
-# elk-stalk
+# elk-stack
